@@ -1,0 +1,17 @@
+# Android
+android/app/build/
+android/build/
+android/.gradle/
+android/.idea/
+android/.kotlin/
+android/local.properties
+android/capacitor-cordova-android-plugins/build/
+*.apk
+*.aab
+
+# Node
+node_modules/
+npm-debug.log*
+
+# OS
+.DS_Store
